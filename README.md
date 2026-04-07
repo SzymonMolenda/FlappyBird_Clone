@@ -1,7 +1,5 @@
 # FlappyBird_Clone
 
-# FlappySwift
-
 [![BuddyBuild](https://dashboard.buddybuild.com/api/statusImage?appID=55dd277abbda430100397040&branch=master&build=latest)](https://dashboard.buddybuild.com/apps/55dd277abbda430100397040/build/latest)
 
 An implementation of the classic Flappy Bird game built using Swift and SpriteKit for iOS. 
