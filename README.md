@@ -17,10 +17,4 @@ This repository contains a functional clone of Flappy Bird, designed to demonstr
 * **SpriteKit** (Apple's 2D game engine)
 * **Xcode**
 
-## 🚀 Getting Started
 
-To get a local copy up and running, follow these simple steps.
-
-### Prerequisites
-* **macOS** with Xcode installed
-* **iOS Simulator** or connected iOS Device 
